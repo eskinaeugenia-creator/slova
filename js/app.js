@@ -2,7 +2,7 @@
 (function () {
   'use strict';
   const C = window.Core;
-  const APP_VERSION = '1.32.5', DATA_FORMAT = 1;
+  const APP_VERSION = '1.32.6', DATA_FORMAT = 1;
 
   // ---------- Состояние ----------
   const S = {
